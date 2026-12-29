@@ -1,4 +1,4 @@
-# Hi, I'm Anushiya Gurunathan! 👋
+# Hi, I'm Anusuya Gurunathan! 👋
 
 ### Aspiring Data Analyst | Business Intelligence Enthusiast
 
