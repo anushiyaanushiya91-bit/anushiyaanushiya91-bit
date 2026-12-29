@@ -74,6 +74,17 @@ To build a successful career as a Data Analyst and continuously grow in Data Sci
 
 🔗 <a href="https://github.com/anushiyaanushiya91-bit/Hospital-ER-Data-PowerBI">View Project</a>
 
+
+<h3>3. E-Learning Platform Purchase Analysis | MySQL</h3>
+
+- Created relational database using MySQL.
+- Used INNER JOIN, LEFT JOIN and RIGHT JOIN.
+- Analyzed course purchases, learner spending and revenue.
+- Identified top-selling courses and course categories.
+
+🔗 <a href="https://github.com/anushiyaanushiya91-bit/MySQL-Module-Capstone-Project">View Project</a>
+
+
 <h3>2. InsureScope | Python Data Analysis</h3>
 
 - Analyzed medical insurance costs using Python.
