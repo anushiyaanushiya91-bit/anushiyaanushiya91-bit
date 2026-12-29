@@ -100,7 +100,6 @@ To build a successful career as a Data Analyst and continuously grow in Data Sci
 🔗 <a href="https://github.com/anushiyaanushiya91-bit/python-data-analysis-eda-pandas-matplotlib-seaborn-medical-insurance">View Project</a>
 
 
-![Anushiya Gurunathan - Data Analyst](6d06137a-9f80-4d2a-b8df-63862f8a458f.png)
 
 
 
