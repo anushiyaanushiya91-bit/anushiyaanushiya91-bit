@@ -42,3 +42,23 @@ To build a successful career as a Data Analyst and continuously grow in Data Sci
 - GitHub: https://github.com/anushiyaanushiya91-bit
 
 **Thank you for visiting my profile!**
+
+
+<h2 align="center">Data Analyst | Power BI | SQL | Python</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;Power+BI+Enthusiast;SQL+%7C+Python+%7C+Excel;Turning+Data+into+Insights" />
+</p>
+
+<h2 align="center">Tech Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,github,vscode" />
+</p>
+
+<h2 align="center">GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anushiyaanushiya91-bit&show_icons=true&theme=tokyonight" />
+</p>
+
