@@ -56,9 +56,10 @@ To build a successful career as a Data Analyst and continuously grow in Data Sci
   <img src="https://skillicons.dev/icons?i=python,mysql,github,vscode" />
 </p>
 
+
 <h2 align="center">GitHub Statistics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anushiyaanushiya91-bit&show_icons=true&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anushiyaanushiya91-bit&theme=github_dark" />
 </p>
 
