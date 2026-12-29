@@ -85,9 +85,6 @@ To build a successful career as a Data Analyst and continuously grow in Data Sci
 🔗 <a href="https://github.com/anushiyaanushiya91-bit/MySQL-Module-Capstone-Project">View Project</a>
 
 
-<p align="center">
-  <img src="profile-banner.png" alt="Anushiya Gurunathan - Data Analyst" width="100%">
-</p>
 
 
 <h3>2. InsureScope | Python Data Analysis</h3>
