@@ -64,10 +64,6 @@ To build a successful career as a Data Analyst and continuously grow in Data Sci
 </p>
 
 
-<p align="center">
-  <img src="6d06137a-9f80-4d2a-b8df-63862f8a458f.png"
-       alt="Anushiya Gurunathan - Data Analyst"
-       width="100%">
 </p>
 
 
@@ -103,6 +99,8 @@ To build a successful career as a Data Analyst and continuously grow in Data Sci
 
 🔗 <a href="https://github.com/anushiyaanushiya91-bit/python-data-analysis-eda-pandas-matplotlib-seaborn-medical-insurance">View Project</a>
 
+
+![Anushiya Gurunathan - Data Analyst](6d06137a-9f80-4d2a-b8df-63862f8a458f.png)
 
 
 
