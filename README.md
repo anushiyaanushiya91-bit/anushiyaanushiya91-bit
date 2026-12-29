@@ -63,3 +63,22 @@ To build a successful career as a Data Analyst and continuously grow in Data Sci
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anushiyaanushiya91-bit&theme=github_dark" />
 </p>
 
+
+<h2 align="center">My Projects</h2>
+
+<h3>1. Hospital ER Data Analysis | Power BI</h3>
+
+- Analyzed hospital emergency room data using Power BI.
+- Created KPI cards, charts, and interactive slicers.
+- Explored patient visits, waiting time, admissions, and satisfaction.
+
+🔗 <a href="https://github.com/anushiyaanushiya91-bit/Hospital-ER-Data-PowerBI">View Project</a>
+
+<h3>2. InsureScope | Python Data Analysis</h3>
+
+- Analyzed medical insurance costs using Python.
+- Performed data cleaning and exploratory data analysis.
+- Identified key factors influencing insurance charges.
+
+🔗 <a href="https://github.com/anushiyaanushiya91-bit/python-data-analysis-eda-pandas-matplotlib-seaborn-medical-insurance">View Project</a>
+
